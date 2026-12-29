@@ -270,10 +270,10 @@ version = "1.18.8+1"
 
 [[deps.ChainRules]]
 deps = ["Adapt", "ChainRulesCore", "Distributed", "GPUArraysCore", "IrrationalConstants", "LinearAlgebra", "Random", "RealDot", "SparseArrays", "SparseInverseSubset", "Statistics", "StructArrays"]
-git-tree-sha1 = "7f19a5d801862e78b531dfae1b727817c9c01ff9"
+git-tree-sha1 = "54dc646b7e0cab73f778b550ad4d71d4a569d9c6"
 registries = "General"
 uuid = "082447d4-558c-5d27-93f4-14fc19e9eca2"
-version = "1.74.16"
+version = "1.74.17"
 
 [[deps.ChainRulesCore]]
 deps = ["LinearAlgebra"]
